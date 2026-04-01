@@ -1,0 +1,19 @@
+{
+  "name": "darrellbechtel-plugins",
+  "owner": {
+    "name": "Darrell Bechtel"
+  },
+  "plugins": [
+    {
+      "name": "multiagent-team",
+      "description": "Research-informed multi-agent engineering team with Blackboard coordination, BDI-based orchestration, and time-budgeted autonomous execution.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/darrellbechtel/Plugins.git",
+        "sha": "83f434ef85c9a076419fe2eb43bfcc24dfeca6b0"
+      },
+      "homepage": "https://github.com/darrellbechtel/Plugins"
+    }
+  ]
+}
